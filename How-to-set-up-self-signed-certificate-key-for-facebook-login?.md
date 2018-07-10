@@ -8,6 +8,10 @@ On Mac, you can change the configuration with below command.
 ```
 sudo vi /etc/hosts
 ```
+And then add this line.
+```
+127.0.0.1    (example.domain.com)
+```
 
 ## Create self-signed certificate key
 
