@@ -11,7 +11,9 @@ sudo vi /etc/hosts
 
 ## Create self-signed certificate key
 
-See and follow this link: https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec
+See and follow this posting.
+
+link: https://medium.freecodecamp.org/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec
 
 git: https://github.com/dakshshah96/local-cert-generator/
 
