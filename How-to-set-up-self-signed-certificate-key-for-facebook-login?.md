@@ -10,7 +10,7 @@ sudo vi /etc/hosts
 ```
 And then add this line.
 ```
-127.0.0.1    (example.domain.com)
+127.0.0.1    example.domain.com
 ```
 
 ## Create self-signed certificate key
@@ -41,7 +41,7 @@ CN = localhost
 
 In the above configuration,
 
-CN = ~~localhost~~ <- We cannot use localhost. Use another domain.
+CN = ~~localhost~~ <- We cannot use localhost. Change it to example.domain.com.
 
 
 ```
@@ -56,7 +56,7 @@ DNS.1 = localhost
 
 In the above configuration,
 
-DNS.1 = ~~localhost~~ <- We cannot use localhost. Use another domain.
+DNS.1 = ~~localhost~~ <- We cannot use localhost. Change it to example.domain.com.
 
 ## Register your key to KeyChain(for Mac)
 
